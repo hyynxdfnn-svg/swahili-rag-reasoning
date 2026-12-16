@@ -1,0 +1,25 @@
+{
+  "factual": {
+    "mean": 5,
+    "std": 0.0,
+    "median": 5.0,
+    "min": 5,
+    "max": 5
+  },
+  "completeness": {
+    "mean": 4.533,
+    "std": 0.718,
+    "median": 5.0,
+    "min": 3,
+    "max": 5
+  },
+  "fluency": {
+    "mean": 4.533,
+    "std": 0.499,
+    "median": 5.0,
+    "min": 4,
+    "max": 5
+  },
+  "overall_mean": 4.689,
+  "n": 30
+}

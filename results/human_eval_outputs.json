@@ -1,0 +1,726 @@
+[
+  {
+    "id": "q062",
+    "category": "outcome",
+    "query": "Kushughulikia magonjwa kwa nyanya kunaleta faida gani kwa mavuno?",
+    "gloss_zh": "处理番茄的植物病害问题对产量有什么好处？",
+    "answer_sw": "Kwa tatizo la magonjwa kwa kilimo cha nyanya, mbinu mwafaka huleta mavuno mengi, kupungua kwa magonjwa na kupungua kwa wadudu.",
+    "answer_zh": "针对番茄的植物病害问题，相应农艺措施有助于提升产量提高、病害减少、虫害减少。",
+    "gold_answers_sw": [
+      "upinzani dhidi ya ukame",
+      "kupungua kwa magonjwa",
+      "mavuno mengi",
+      "rutuba ya udongo",
+      "kupungua kwa wadudu"
+    ],
+    "gold_paths": 8,
+    "confidence": 0.9327,
+    "path_nodes": [
+      "nyanya",
+      "magonjwa",
+      "mbegu bora",
+      "mavuno mengi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q064",
+    "category": "outcome",
+    "query": "Tatizo la ukame kwa nyanya linaweza kutatuliwa kwa mbinu gani, na mbinu hiyo huongeza nini?",
+    "gloss_zh": "番茄的干旱问题可用什么措施解决，该措施能带来什么提升？",
+    "answer_sw": "Kwa tatizo la ukame kwa kilimo cha nyanya, mbinu mwafaka huleta upinzani dhidi ya ukame, mavuno mengi na kuhifadhi unyevu.",
+    "answer_zh": "针对番茄的干旱问题，相应农艺措施有助于提升抗旱能力、产量提高、保墒。",
+    "gold_answers_sw": [
+      "mavuno mengi",
+      "upinzani dhidi ya ukame",
+      "kuhifadhi unyevu"
+    ],
+    "gold_paths": 6,
+    "confidence": 0.9418,
+    "path_nodes": [
+      "nyanya",
+      "ukame",
+      "umwagiliaji",
+      "upinzani dhidi ya ukame"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q065",
+    "category": "outcome",
+    "query": "Ili kutatua magonjwa kwenye viazi mviringo, ni matokeo gani mazuri yanatarajiwa?",
+    "gloss_zh": "为解决马铃薯的植物病害问题，预期会带来哪些良好效果？",
+    "answer_sw": "Kwa tatizo la magonjwa kwa kilimo cha viazi mviringo, mbinu mwafaka huleta kupungua kwa magonjwa, kupungua kwa wadudu na rutuba ya udongo.",
+    "answer_zh": "针对马铃薯的植物病害问题，相应农艺措施有助于提升病害减少、虫害减少、土壤肥力提升。",
+    "gold_answers_sw": [
+      "upinzani dhidi ya ukame",
+      "kupungua kwa magonjwa",
+      "mavuno mengi",
+      "rutuba ya udongo",
+      "kupungua kwa wadudu"
+    ],
+    "gold_paths": 8,
+    "confidence": 0.9392,
+    "path_nodes": [
+      "viazi mviringo",
+      "magonjwa",
+      "usafi wa shamba",
+      "kupungua kwa magonjwa"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q067",
+    "category": "outcome",
+    "query": "Ni faida gani inayopatikana baada ya kutatua ukame kwenye kilimo cha miwa?",
+    "gloss_zh": "解决甘蔗种植中的干旱问题后可获得什么效益？",
+    "answer_sw": "Kwa tatizo la ukame kwa kilimo cha miwa, mbinu mwafaka huleta upinzani dhidi ya ukame, mavuno mengi na kuhifadhi unyevu.",
+    "answer_zh": "针对甘蔗的干旱问题，相应农艺措施有助于提升抗旱能力、产量提高、保墒。",
+    "gold_answers_sw": [
+      "mavuno mengi",
+      "upinzani dhidi ya ukame",
+      "kuhifadhi unyevu"
+    ],
+    "gold_paths": 6,
+    "confidence": 0.9256,
+    "path_nodes": [
+      "miwa",
+      "ukame",
+      "umwagiliaji",
+      "upinzani dhidi ya ukame"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q072",
+    "category": "outcome",
+    "query": "Tatizo la magonjwa kwa karanga linaweza kutatuliwa kwa mbinu gani, na mbinu hiyo huongeza nini?",
+    "gloss_zh": "花生的植物病害问题可用什么措施解决，该措施能带来什么提升？",
+    "answer_sw": "Kwa tatizo la magonjwa kwa kilimo cha karanga, mbinu mwafaka huleta kupungua kwa magonjwa, kupungua kwa wadudu na mavuno mengi.",
+    "answer_zh": "针对花生的植物病害问题，相应农艺措施有助于提升病害减少、虫害减少、产量提高。",
+    "gold_answers_sw": [
+      "upinzani dhidi ya ukame",
+      "kupungua kwa magonjwa",
+      "mavuno mengi",
+      "rutuba ya udongo",
+      "kupungua kwa wadudu"
+    ],
+    "gold_paths": 8,
+    "confidence": 0.9541,
+    "path_nodes": [
+      "karanga",
+      "magonjwa",
+      "usafi wa shamba",
+      "kupungua kwa magonjwa"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q074",
+    "category": "outcome",
+    "query": "Kushughulikia wadudu kwa kahawa kunaleta faida gani kwa mavuno?",
+    "gloss_zh": "处理咖啡的虫害问题对产量有什么好处？",
+    "answer_sw": "Kwa tatizo la wadudu kwa kilimo cha kahawa, mbinu mwafaka huleta mavuno mengi, kupungua kwa wadudu na kupungua kwa magonjwa.",
+    "answer_zh": "针对咖啡的虫害问题，相应农艺措施有助于提升产量提高、虫害减少、病害减少。",
+    "gold_answers_sw": [
+      "kupungua kwa wadudu",
+      "mavuno mengi",
+      "kupungua kwa magonjwa",
+      "rutuba ya udongo",
+      "upinzani dhidi ya ukame"
+    ],
+    "gold_paths": 10,
+    "confidence": 0.9617,
+    "path_nodes": [
+      "kahawa",
+      "wadudu",
+      "dawa za wadudu",
+      "mavuno mengi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q087",
+    "category": "practice_outcome",
+    "query": "Mbinu ya umwagiliaji ina faida gani?",
+    "gloss_zh": "灌溉措施有什么好处？",
+    "answer_sw": "Mbinu ya umwagiliaji huleta mavuno mengi na upinzani dhidi ya ukame.",
+    "answer_zh": "灌溉措施有助于提升产量提高、抗旱能力。",
+    "gold_answers_sw": [
+      "mavuno mengi",
+      "upinzani dhidi ya ukame"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9925,
+    "path_nodes": [
+      "umwagiliaji",
+      "mavuno mengi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q088",
+    "category": "practice_outcome",
+    "query": "matandazo huongeza nini?",
+    "gloss_zh": "覆盖保墒能提升什么？",
+    "answer_sw": "Mbinu ya matandazo huleta mavuno mengi na kuhifadhi unyevu.",
+    "answer_zh": "覆盖保墒措施有助于提升产量提高、保墒。",
+    "gold_answers_sw": [
+      "kuhifadhi unyevu",
+      "mavuno mengi"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9981,
+    "path_nodes": [
+      "matandazo",
+      "mavuno mengi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q095",
+    "category": "practice_outcome",
+    "query": "Ni matokeo gani mazuri yanayotokana na mifereji ya maji?",
+    "gloss_zh": "排水沟能带来哪些良好效果？",
+    "answer_sw": "Mbinu ya mifereji ya maji huleta mavuno mengi na kupungua kwa mafuriko.",
+    "answer_zh": "排水沟措施有助于提升产量提高、洪涝减少。",
+    "gold_answers_sw": [
+      "kupungua kwa mafuriko",
+      "mavuno mengi"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9916,
+    "path_nodes": [
+      "mifereji ya maji",
+      "mavuno mengi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q097",
+    "category": "practice_outcome",
+    "query": "usafi wa shamba huongeza nini?",
+    "gloss_zh": "田园清洁能提升什么？",
+    "answer_sw": "Mbinu ya usafi wa shamba huleta kupungua kwa wadudu na kupungua kwa magonjwa.",
+    "answer_zh": "田园清洁措施有助于提升虫害减少、病害减少。",
+    "gold_answers_sw": [
+      "kupungua kwa wadudu",
+      "kupungua kwa magonjwa"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9981,
+    "path_nodes": [
+      "usafi wa shamba",
+      "kupungua kwa wadudu"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q079",
+    "category": "practice_resource",
+    "query": "Mbinu ya mbolea ya viwandani inahitaji rasilimali gani?",
+    "gloss_zh": "化肥措施需要什么资源？",
+    "answer_sw": "Mbinu ya mbolea ya viwandani inahitaji kazi na pesa.",
+    "answer_zh": "化肥措施需要劳动力、资金。",
+    "gold_answers_sw": [
+      "pesa",
+      "kazi"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9945,
+    "path_nodes": [
+      "mbolea ya viwandani",
+      "kazi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q080",
+    "category": "practice_resource",
+    "query": "Kutumia kubadilisha mazao, ni rasilimali gani zinazohitajika?",
+    "gloss_zh": "采用轮作需要哪些资源？",
+    "answer_sw": "Mbinu ya kubadilisha mazao inahitaji kazi na mbegu.",
+    "answer_zh": "轮作措施需要劳动力、种子。",
+    "gold_answers_sw": [
+      "mbegu",
+      "kazi"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9938,
+    "path_nodes": [
+      "kubadilisha mazao",
+      "kazi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q083",
+    "category": "practice_resource",
+    "query": "Kutumia mbegu bora, ni rasilimali gani zinazohitajika?",
+    "gloss_zh": "采用良种需要哪些资源？",
+    "answer_sw": "Mbinu ya mbegu bora inahitaji mbegu na pesa.",
+    "answer_zh": "良种措施需要种子、资金。",
+    "gold_answers_sw": [
+      "mbegu",
+      "pesa"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9958,
+    "path_nodes": [
+      "mbegu bora",
+      "mbegu"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q085",
+    "category": "practice_resource",
+    "query": "Mbinu ya kuhifadhi maji inahitaji rasilimali gani?",
+    "gloss_zh": "集水蓄水措施需要什么资源？",
+    "answer_sw": "Mbinu ya kuhifadhi maji inahitaji maji na kazi.",
+    "answer_zh": "集水蓄水措施需要水、劳动力。",
+    "gold_answers_sw": [
+      "maji",
+      "kazi"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.996,
+    "path_nodes": [
+      "kuhifadhi maji",
+      "maji"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q032",
+    "category": "problem_solve",
+    "query": "Tatizo la magonjwa linatatuliwa vipi?",
+    "gloss_zh": "植物病害问题如何解决？",
+    "answer_sw": "Tatizo la magonjwa hutatuliwa kwa mbegu bora, kubadilisha mazao na usafi wa shamba.",
+    "answer_zh": "植物病害问题可通过良种、轮作、田园清洁等措施解决。",
+    "gold_answers_sw": [
+      "mbegu bora",
+      "kubadilisha mazao",
+      "usafi wa shamba"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.9817,
+    "path_nodes": [
+      "magonjwa",
+      "mbegu bora"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q035",
+    "category": "problem_solve",
+    "query": "Tatizo la joto kali linatatuliwa vipi?",
+    "gloss_zh": "高温热害问题如何解决？",
+    "answer_sw": "Tatizo la joto kali hutatuliwa kwa matandazo, umwagiliaji na kupanda miti.",
+    "answer_zh": "高温热害问题可通过覆盖保墒、灌溉、植树/农林复合等措施解决。",
+    "gold_answers_sw": [
+      "matandazo",
+      "umwagiliaji",
+      "kupanda miti"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.992,
+    "path_nodes": [
+      "joto kali",
+      "matandazo"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q041",
+    "category": "resource",
+    "query": "Ili kutatua upungufu wa virutubisho kwa mpunga, ni rasilimali gani inayohitajika?",
+    "gloss_zh": "为解决水稻的养分缺乏，需要什么资源？",
+    "answer_sw": "Ili kutatua tatizo la upungufu wa virutubisho kwa kilimo cha mpunga, mbinu mwafaka zinahitaji kazi, majani na mbegu.",
+    "answer_zh": "为解决水稻的养分缺乏问题，相应农艺措施需要劳动力、秸秆/覆盖物、种子。",
+    "gold_answers_sw": [
+      "majani",
+      "kazi",
+      "pesa",
+      "mbegu"
+    ],
+    "gold_paths": 6,
+    "confidence": 0.9508,
+    "path_nodes": [
+      "mpunga",
+      "upungufu wa virutubisho",
+      "mbolea ya asili",
+      "kazi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q043",
+    "category": "resource",
+    "query": "Ni rasilimali gani muhimu ili kushughulikia wadudu kwenye nyanya?",
+    "gloss_zh": "处理番茄的虫害问题需要什么关键资源？",
+    "answer_sw": "Ili kutatua tatizo la wadudu kwa kilimo cha nyanya, mbinu mwafaka zinahitaji pesa, dawa na kazi.",
+    "answer_zh": "为解决番茄的虫害问题，相应农艺措施需要资金、农药、劳动力。",
+    "gold_answers_sw": [
+      "dawa",
+      "pesa",
+      "mbegu",
+      "kazi"
+    ],
+    "gold_paths": 7,
+    "confidence": 0.9294,
+    "path_nodes": [
+      "nyanya",
+      "wadudu",
+      "dawa za wadudu",
+      "pesa"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q044",
+    "category": "resource",
+    "query": "Kwa tatizo la ukame kwenye kilimo cha nyanya, mbinu mwafaka inahitaji rasilimali gani?",
+    "gloss_zh": "针对番茄的干旱问题，合适措施需要什么资源？",
+    "answer_sw": "Ili kutatua tatizo la ukame kwa kilimo cha nyanya, mbinu mwafaka zinahitaji maji, pesa na kazi.",
+    "answer_zh": "为解决番茄的干旱问题，相应农艺措施需要水、资金、劳动力。",
+    "gold_answers_sw": [
+      "maji",
+      "pesa",
+      "majani",
+      "kazi"
+    ],
+    "gold_paths": 6,
+    "confidence": 0.8799,
+    "path_nodes": [
+      "nyanya",
+      "ukame",
+      "umwagiliaji",
+      "maji"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q047",
+    "category": "resource",
+    "query": "Ni rasilimali gani muhimu ili kushughulikia ukame kwenye miwa?",
+    "gloss_zh": "处理甘蔗的干旱问题需要什么关键资源？",
+    "answer_sw": "Ili kutatua tatizo la ukame kwa kilimo cha miwa, mbinu mwafaka zinahitaji majani, kazi na maji.",
+    "answer_zh": "为解决甘蔗的干旱问题，相应农艺措施需要秸秆/覆盖物、劳动力、水。",
+    "gold_answers_sw": [
+      "maji",
+      "pesa",
+      "majani",
+      "kazi"
+    ],
+    "gold_paths": 6,
+    "confidence": 0.8963,
+    "path_nodes": [
+      "miwa",
+      "ukame",
+      "matandazo",
+      "majani"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q052",
+    "category": "resource",
+    "query": "Kwa tatizo la magonjwa kwenye kilimo cha karanga, mbinu mwafaka inahitaji rasilimali gani?",
+    "gloss_zh": "针对花生的植物病害问题，合适措施需要什么资源？",
+    "answer_sw": "Ili kutatua tatizo la magonjwa kwa kilimo cha karanga, mbinu mwafaka zinahitaji kazi, pesa na mbegu.",
+    "answer_zh": "为解决花生的植物病害问题，相应农艺措施需要劳动力、资金、种子。",
+    "gold_answers_sw": [
+      "mbegu",
+      "pesa",
+      "kazi"
+    ],
+    "gold_paths": 5,
+    "confidence": 0.9234,
+    "path_nodes": [
+      "karanga",
+      "magonjwa",
+      "usafi wa shamba",
+      "kazi"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q054",
+    "category": "resource",
+    "query": "Tatizo la wadudu kwa kahawa linatatuliwa kwa mbinu inayotumia rasilimali gani?",
+    "gloss_zh": "咖啡的虫害问题所用措施消耗什么资源？",
+    "answer_sw": "Ili kutatua tatizo la wadudu kwa kilimo cha kahawa, mbinu mwafaka zinahitaji pesa, dawa na kazi.",
+    "answer_zh": "为解决咖啡的虫害问题，相应农艺措施需要资金、农药、劳动力。",
+    "gold_answers_sw": [
+      "dawa",
+      "pesa",
+      "mbegu",
+      "kazi"
+    ],
+    "gold_paths": 7,
+    "confidence": 0.9319,
+    "path_nodes": [
+      "kahawa",
+      "wadudu",
+      "dawa za wadudu",
+      "pesa"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q001",
+    "category": "soil",
+    "query": "Udongo upi unafaa kwa kilimo cha mahindi?",
+    "gloss_zh": "种植玉米适宜什么土壤？",
+    "answer_sw": "Kwa kilimo cha mahindi, udongo unaofaa ni udongo wa kichanga na udongo wenye rutuba.",
+    "answer_zh": "种植玉米适宜沙质土、肥沃壤土。",
+    "gold_answers_sw": [
+      "udongo wenye rutuba",
+      "udongo wa kichanga"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9938,
+    "path_nodes": [
+      "mahindi",
+      "udongo wa kichanga"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q007",
+    "category": "soil",
+    "query": "Ni aina gani ya udongo inahitajika kwa ajili ya kilimo cha karanga?",
+    "gloss_zh": "种植花生需要哪种类型的土壤？",
+    "answer_sw": "Kwa kilimo cha karanga, udongo unaofaa ni udongo wa kichanga na udongo wenye rutuba.",
+    "answer_zh": "种植花生适宜沙质土、肥沃壤土。",
+    "gold_answers_sw": [
+      "udongo wa kichanga",
+      "udongo wenye rutuba"
+    ],
+    "gold_paths": 2,
+    "confidence": 0.9929,
+    "path_nodes": [
+      "karanga",
+      "udongo wa kichanga"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q014",
+    "category": "solve",
+    "query": "Nifanyeje ili kutatua tatizo la upungufu wa virutubisho kwenye kilimo cha mpunga?",
+    "gloss_zh": "如何解决水稻种植中的养分缺乏问题？",
+    "answer_sw": "Kwa kilimo cha mpunga, tatizo la upungufu wa virutubisho hutatuliwa kwa mbolea ya asili, kubadilisha mazao na mbolea ya viwandani.",
+    "answer_zh": "对于水稻的养分缺乏问题，可通过有机肥、轮作、化肥等措施解决。",
+    "gold_answers_sw": [
+      "mbolea ya asili",
+      "mbolea ya viwandani",
+      "kubadilisha mazao"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.984,
+    "path_nodes": [
+      "mpunga",
+      "upungufu wa virutubisho",
+      "mbolea ya asili"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q016",
+    "category": "solve",
+    "query": "Ni mbinu gani inavyoondoa wadudu kwa kilimo cha nyanya?",
+    "gloss_zh": "什么措施可以消除番茄的虫害？",
+    "answer_sw": "Kwa kilimo cha nyanya, tatizo la wadudu hutatuliwa kwa dawa za wadudu, mbegu bora na kubadilisha mazao.",
+    "answer_zh": "对于番茄的虫害问题，可通过杀虫剂、良种、轮作等措施解决。",
+    "gold_answers_sw": [
+      "dawa za wadudu",
+      "kubadilisha mazao",
+      "mbegu bora",
+      "usafi wa shamba"
+    ],
+    "gold_paths": 4,
+    "confidence": 0.9638,
+    "path_nodes": [
+      "nyanya",
+      "wadudu",
+      "dawa za wadudu"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q018",
+    "category": "solve",
+    "query": "Kwa kilimo cha viazi mviringo, tatizo la magonjwa linatatuliwa vipi?",
+    "gloss_zh": "在马铃薯种植中，植物病害问题如何解决？",
+    "answer_sw": "Kwa kilimo cha viazi mviringo, tatizo la magonjwa hutatuliwa kwa mbegu bora, kubadilisha mazao na usafi wa shamba.",
+    "answer_zh": "对于马铃薯的植物病害问题，可通过良种、轮作、田园清洁等措施解决。",
+    "gold_answers_sw": [
+      "mbegu bora",
+      "kubadilisha mazao",
+      "usafi wa shamba"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.9773,
+    "path_nodes": [
+      "viazi mviringo",
+      "magonjwa",
+      "mbegu bora"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q020",
+    "category": "solve",
+    "query": "Tatizo la ukame kwenye miwa linatatuliwa vipi?",
+    "gloss_zh": "甘蔗的干旱问题如何解决？",
+    "answer_sw": "Kwa kilimo cha miwa, tatizo la ukame hutatuliwa kwa matandazo, umwagiliaji na kuhifadhi maji.",
+    "answer_zh": "对于甘蔗的干旱问题，可通过覆盖保墒、灌溉、集水蓄水等措施解决。",
+    "gold_answers_sw": [
+      "umwagiliaji",
+      "matandazo",
+      "kuhifadhi maji"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.9761,
+    "path_nodes": [
+      "miwa",
+      "ukame",
+      "matandazo"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q023",
+    "category": "solve",
+    "query": "Kwa kilimo cha maharagwe, tatizo la ukame linatatuliwa vipi?",
+    "gloss_zh": "在菜豆种植中，干旱问题如何解决？",
+    "answer_sw": "Kwa kilimo cha maharagwe, tatizo la ukame hutatuliwa kwa matandazo, umwagiliaji na kuhifadhi maji.",
+    "answer_zh": "对于菜豆的干旱问题，可通过覆盖保墒、灌溉、集水蓄水等措施解决。",
+    "gold_answers_sw": [
+      "umwagiliaji",
+      "matandazo",
+      "kuhifadhi maji"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.9766,
+    "path_nodes": [
+      "maharagwe",
+      "ukame",
+      "matandazo"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  },
+  {
+    "id": "q025",
+    "category": "solve",
+    "query": "Tatizo la magonjwa kwenye karanga linatatuliwa vipi?",
+    "gloss_zh": "花生的植物病害问题如何解决？",
+    "answer_sw": "Kwa kilimo cha karanga, tatizo la magonjwa hutatuliwa kwa mbegu bora, kubadilisha mazao na usafi wa shamba.",
+    "answer_zh": "对于花生的植物病害问题，可通过良种、轮作、田园清洁等措施解决。",
+    "gold_answers_sw": [
+      "mbegu bora",
+      "kubadilisha mazao",
+      "usafi wa shamba"
+    ],
+    "gold_paths": 3,
+    "confidence": 0.9777,
+    "path_nodes": [
+      "karanga",
+      "magonjwa",
+      "mbegu bora"
+    ],
+    "factual": "",
+    "completeness": "",
+    "fluency": "",
+    "comment": ""
+  }
+]

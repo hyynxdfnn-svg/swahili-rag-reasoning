@@ -1,0 +1,144 @@
+{
+  "sims": [
+    {
+      "value": 20,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9188,
+      "hard_f1": 0.911,
+      "latency_ms": 12.67
+    },
+    {
+      "value": 40,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9229,
+      "latency_ms": 27.11
+    },
+    {
+      "value": 80,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9299,
+      "latency_ms": 78.75
+    },
+    {
+      "value": 120,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9341,
+      "latency_ms": 99.8
+    },
+    {
+      "value": 180,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9384,
+      "latency_ms": 136.49
+    },
+    {
+      "value": 300,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9426,
+      "latency_ms": 220.7
+    }
+  ],
+  "c": [
+    {
+      "value": 0.5,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9426,
+      "latency_ms": 134.34
+    },
+    {
+      "value": 0.75,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9426,
+      "latency_ms": 138.69
+    },
+    {
+      "value": 1.0,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9426,
+      "latency_ms": 142.86
+    },
+    {
+      "value": 1.25,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9384,
+      "latency_ms": 145.99
+    },
+    {
+      "value": 1.5,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9426,
+      "hard_f1": 0.9341,
+      "latency_ms": 143.48
+    },
+    {
+      "value": 2.0,
+      "test_hit": 1.0,
+      "hard_hit": 1.0,
+      "test_f1": 0.9341,
+      "hard_f1": 0.9261,
+      "latency_ms": 148.42
+    }
+  ],
+  "astar_w": [
+    {
+      "value": 0.0,
+      "test_hit": 1.0,
+      "hard_hit": 0.8806,
+      "test_f1": 0.9426,
+      "hard_f1": 0.8104,
+      "latency_ms": 22.7
+    },
+    {
+      "value": 0.15,
+      "test_hit": 1.0,
+      "hard_hit": 0.8806,
+      "test_f1": 0.9426,
+      "hard_f1": 0.8104,
+      "latency_ms": 22.02
+    },
+    {
+      "value": 0.35,
+      "test_hit": 1.0,
+      "hard_hit": 0.8806,
+      "test_f1": 0.9426,
+      "hard_f1": 0.8104,
+      "latency_ms": 21.59
+    },
+    {
+      "value": 0.55,
+      "test_hit": 1.0,
+      "hard_hit": 0.8806,
+      "test_f1": 0.9426,
+      "hard_f1": 0.8104,
+      "latency_ms": 22.68
+    },
+    {
+      "value": 0.8,
+      "test_hit": 1.0,
+      "hard_hit": 0.8806,
+      "test_f1": 0.9426,
+      "hard_f1": 0.8104,
+      "latency_ms": 25.12
+    }
+  ]
+}

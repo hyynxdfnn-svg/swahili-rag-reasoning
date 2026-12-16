@@ -1,0 +1,136 @@
+{
+  "main": {
+    "bm25_rag": {
+      "n": 67,
+      "AnsHit@1": 0.5821,
+      "SetF1@3": 0.4642,
+      "PathAcc@1": 0.4179,
+      "ECE": 0.1951,
+      "Brier": 0.111,
+      "AvgConf": 0.387,
+      "LatencyMs": 3.27,
+      "method_name": "BM25-RAG（单跳检索基线）"
+    },
+    "astar": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "SetF1@3": 0.9426,
+      "PathAcc@1": 1.0,
+      "ECE": 0.6839,
+      "Brier": 0.5044,
+      "AvgConf": 0.3161,
+      "LatencyMs": 6.87,
+      "method_name": "A* 路径搜索"
+    },
+    "mcts": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "SetF1@3": 0.9426,
+      "PathAcc@1": 1.0,
+      "ECE": 0.5985,
+      "Brier": 0.3906,
+      "AvgConf": 0.4015,
+      "LatencyMs": 84.42,
+      "method_name": "MCTS 路径搜索"
+    },
+    "hybrid": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "SetF1@3": 0.9426,
+      "PathAcc@1": 1.0,
+      "ECE": 0.5478,
+      "Brier": 0.3121,
+      "AvgConf": 0.4522,
+      "LatencyMs": 174.04,
+      "method_name": "A*+MCTS 混合搜索（未校准）"
+    },
+    "full": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "SetF1@3": 0.9426,
+      "PathAcc@1": 1.0,
+      "ECE": 0.0348,
+      "Brier": 0.0022,
+      "AvgConf": 0.9652,
+      "LatencyMs": 169.16,
+      "method_name": "A*+MCTS 混合搜索 + 特征校准（完整系统）"
+    }
+  },
+  "hard": {
+    "bm25_rag": {
+      "n": 67,
+      "AnsHit@1": 0.4478,
+      "ECE": 0.1831,
+      "Brier": 0.1489,
+      "AvgConf": 0.34
+    },
+    "astar": {
+      "n": 67,
+      "AnsHit@1": 0.8806,
+      "ECE": 0.5592,
+      "Brier": 0.4214,
+      "AvgConf": 0.3214
+    },
+    "mcts": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "ECE": 0.6303,
+      "Brier": 0.4332,
+      "AvgConf": 0.3697
+    },
+    "hybrid": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "ECE": 0.6745,
+      "Brier": 0.4638,
+      "AvgConf": 0.3255
+    },
+    "full": {
+      "n": 67,
+      "AnsHit@1": 1.0,
+      "ECE": 0.0912,
+      "Brier": 0.0154,
+      "AvgConf": 0.9088
+    }
+  },
+  "robustness": {
+    "bm25_rag": {
+      "n": 16,
+      "AnsHit@1": 0.4375,
+      "ECE": 0.1863,
+      "AvgConf": 0.2512
+    },
+    "astar": {
+      "n": 16,
+      "AnsHit@1": 0.9375,
+      "ECE": 0.6006,
+      "AvgConf": 0.3369
+    },
+    "mcts": {
+      "n": 16,
+      "AnsHit@1": 1.0,
+      "ECE": 0.6182,
+      "AvgConf": 0.3818
+    },
+    "hybrid": {
+      "n": 16,
+      "AnsHit@1": 1.0,
+      "ECE": 0.621,
+      "AvgConf": 0.379
+    },
+    "full": {
+      "n": 16,
+      "AnsHit@1": 1.0,
+      "ECE": 0.1828,
+      "AvgConf": 0.8172
+    }
+  },
+  "config": {
+    "simulations": 180,
+    "mcts_c": 1.0,
+    "astar_top_k": 12,
+    "test_size": 67,
+    "dev_size": 30,
+    "robust_size": 16
+  }
+}

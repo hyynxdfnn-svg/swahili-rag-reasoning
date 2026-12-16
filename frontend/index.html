@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KilimoRAG · 斯瓦希里语检索增强推理系统</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+            <circle cx="10" cy="24" r="5" fill="#f6c453"/>
+            <circle cx="24" cy="9" r="5" fill="#9ad1b4"/>
+            <circle cx="24" cy="39" r="5" fill="#9ad1b4"/>
+            <circle cx="38" cy="24" r="6" fill="#f6c453"/>
+            <path d="M14 21l6-8M14 27l6 8M29 12l5 7M29 36l5-7" stroke="#e9f4ee" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M31 24h12M35 19l4 5-4 5" stroke="#1f5d45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>KilimoRAG <span>农业检索增强推理</span></h1>
+          <p>面向低资源语言（斯瓦希里语）的 A*/MCTS 路径搜索与置信度校准系统</p>
+        </div>
+      </div>
+      <div class="stats" id="stats">
+        <div class="stat"><b id="stat-entities">—</b><span>图谱实体</span></div>
+        <div class="stat"><b id="stat-triples">—</b><span>知识三元组</span></div>
+        <div class="stat"><b>4</b><span>推理方法</span></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <section class="side-block">
+          <h3><span class="num">01</span> 推理方法</h3>
+          <div id="methods" class="methods"></div>
+        </section>
+        <section class="side-block">
+          <h3><span class="num">02</span> 示例问题</h3>
+          <div id="examples" class="examples"></div>
+        </section>
+        <section class="side-block legend">
+          <h3><span class="num">03</span> 实体类型</h3>
+          <div id="legend" class="legend-grid"></div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <form id="query-form" class="ask-card" autocomplete="off">
+          <label for="query-input">用斯瓦希里语提问 <small>· 也支持英文借词与中文别名</small></label>
+          <div class="ask-row">
+            <textarea id="query-input" rows="2" placeholder="例如：Nifanyeje ili kutatua tatizo la ukame kwenye kilimo cha mahindi?"></textarea>
+            <button type="submit" id="ask-btn">
+              <span class="btn-label">开始推理</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="ask-hint">系统将依次执行：实体链接 → 意图识别 → 检索与路径搜索 → 特征校准 → 生成斯瓦希里语回答与中文对照</div>
+        </form>
+
+        <div id="loading" class="loading hidden">
+          <div class="spinner"></div>
+          <div class="loading-text"><b>A*/MCTS 正在知识图谱上搜索推理路径…</b><span>BM25 检索 · UCT 模拟 · 15 维特征校准</span></div>
+        </div>
+
+        <div id="result"></div>
+
+        <section id="welcome" class="welcome">
+          <div class="welcome-head">
+            <h2>让检索走出“关键词匹配”，让答案带有“可信的置信度”</h2>
+            <p>低资源语言的农业问答面临双重困境：一方面，问句中的同义表达与借词让词项检索频繁失配；另一方面，多跳问题的答案分散在“作物—灾害—措施—资源/效果”的链路中，单跳检索难以触达。KilimoRAG 在双语知识图谱上联合使用 A* 与 MCTS 搜索推理路径，并用逻辑回归对路径特征做置信度校准。</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature">
+              <div class="f-icon g">A*</div>
+              <h4>启发式路径搜索</h4>
+              <p>以语义边代价与类型图剩余跳数为启发函数，快速锁定高相关推理链路，平均耗时不足 10ms。</p>
+            </article>
+            <article class="feature">
+              <div class="f-icon b">MCTS</div>
+              <h4>UCT 探索与回传</h4>
+              <p>将路径搜索建模为树搜索，用访问次数平衡“利用”与“探索”，在词汇失配时依靠实体覆盖率奖励保持鲁棒。</p>
+            </article>
+            <article class="feature">
+              <div class="f-icon a">σ</div>
+              <h4>特征校准</h4>
+              <p>融合 BM25、词级/字符语义相似度、A*/MCTS 得分与覆盖度等 15 维特征，输出经 Platt 缩放的可靠概率。</p>
+            </article>
+            <article class="feature">
+              <div class="f-icon r">∑</div>
+              <h4>可解释的证据链</h4>
+              <p>每条回答都附带推理路径、候选排序与特征贡献，让农户和农技人员知道“答案从何而来、有多可信”。</p>
+            </article>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <span>KilimoRAG v1.0</span><span>·</span><span>SwahiliAgri-KG：46 实体 / 102 三元组</span><span>·</span><span>FastAPI + 原生前端</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

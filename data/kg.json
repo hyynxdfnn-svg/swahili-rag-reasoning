@@ -1,0 +1,1256 @@
+{
+  "name": "SwahiliAgri-KG",
+  "description": "斯瓦希里语农业知识图谱：作物—土壤—灾害—农艺措施—资源—效果",
+  "types": {
+    "crop": {
+      "zh": "作物",
+      "color": "#2f855a"
+    },
+    "soil": {
+      "zh": "土壤",
+      "color": "#8b5e3c"
+    },
+    "problem": {
+      "zh": "问题/灾害",
+      "color": "#c53030"
+    },
+    "practice": {
+      "zh": "农艺措施",
+      "color": "#2b6cb0"
+    },
+    "resource": {
+      "zh": "资源",
+      "color": "#6b46c1"
+    },
+    "outcome": {
+      "zh": "效果",
+      "color": "#b7791f"
+    }
+  },
+  "relations": {
+    "hupendwa_na_udongo": {
+      "sw": "hupendelewa na",
+      "zh": "适宜土壤",
+      "src": "crop",
+      "dst": "soil"
+    },
+    "husumbuliwa_na": {
+      "sw": "husumbuliwa na",
+      "zh": "易受……危害",
+      "src": "crop",
+      "dst": "problem"
+    },
+    "hutatuliwa_na": {
+      "sw": "hutatuliwa na",
+      "zh": "可通过……解决",
+      "src": "problem",
+      "dst": "practice"
+    },
+    "hutumia": {
+      "sw": "hutumia",
+      "zh": "需要利用",
+      "src": "practice",
+      "dst": "resource"
+    },
+    "huongeza": {
+      "sw": "huongeza",
+      "zh": "有助于提升",
+      "src": "practice",
+      "dst": "outcome"
+    }
+  },
+  "entities": {
+    "mahindi": {
+      "id": "mahindi",
+      "type": "crop",
+      "sw": "mahindi",
+      "zh": "玉米",
+      "en": "maize",
+      "aliases": [
+        "mahindi",
+        "muhindi",
+        "maize",
+        "corn"
+      ]
+    },
+    "mpunga": {
+      "id": "mpunga",
+      "type": "crop",
+      "sw": "mpunga",
+      "zh": "水稻",
+      "en": "rice",
+      "aliases": [
+        "mpunga",
+        "rice",
+        "mchele"
+      ]
+    },
+    "nyanya": {
+      "id": "nyanya",
+      "type": "crop",
+      "sw": "nyanya",
+      "zh": "番茄",
+      "en": "tomato",
+      "aliases": [
+        "nyanya",
+        "tomato",
+        "tomatoes"
+      ]
+    },
+    "viazi_mviringo": {
+      "id": "viazi_mviringo",
+      "type": "crop",
+      "sw": "viazi mviringo",
+      "zh": "马铃薯",
+      "en": "potato",
+      "aliases": [
+        "viazi mviringo",
+        "viazi",
+        "potato",
+        "potatoes"
+      ]
+    },
+    "miwa": {
+      "id": "miwa",
+      "type": "crop",
+      "sw": "miwa",
+      "zh": "甘蔗",
+      "en": "sugarcane",
+      "aliases": [
+        "miwa",
+        "sugarcane"
+      ]
+    },
+    "maharagwe": {
+      "id": "maharagwe",
+      "type": "crop",
+      "sw": "maharagwe",
+      "zh": "菜豆",
+      "en": "common bean",
+      "aliases": [
+        "maharagwe",
+        "haragwe",
+        "beans",
+        "bean"
+      ]
+    },
+    "karanga": {
+      "id": "karanga",
+      "type": "crop",
+      "sw": "karanga",
+      "zh": "花生",
+      "en": "groundnut",
+      "aliases": [
+        "karanga",
+        "njugu",
+        "groundnut",
+        "peanut",
+        "peanuts"
+      ]
+    },
+    "kahawa": {
+      "id": "kahawa",
+      "type": "crop",
+      "sw": "kahawa",
+      "zh": "咖啡",
+      "en": "coffee",
+      "aliases": [
+        "kahawa",
+        "coffee"
+      ]
+    },
+    "udongo_wa_kichanga": {
+      "id": "udongo_wa_kichanga",
+      "type": "soil",
+      "sw": "udongo wa kichanga",
+      "zh": "沙质土",
+      "en": "sandy soil",
+      "aliases": [
+        "udongo wa kichanga",
+        "kichanga",
+        "sandy soil"
+      ]
+    },
+    "udongo_wa_mfinyanzi": {
+      "id": "udongo_wa_mfinyanzi",
+      "type": "soil",
+      "sw": "udongo wa mfinyanzi",
+      "zh": "黏土",
+      "en": "clay soil",
+      "aliases": [
+        "udongo wa mfinyanzi",
+        "mfinyanzi",
+        "clay soil"
+      ]
+    },
+    "udongo_wenye_rutuba": {
+      "id": "udongo_wenye_rutuba",
+      "type": "soil",
+      "sw": "udongo wenye rutuba",
+      "zh": "肥沃壤土",
+      "en": "fertile loam",
+      "aliases": [
+        "udongo wenye rutuba",
+        "udongo wa rutuba",
+        "fertile loam",
+        "loam"
+      ]
+    },
+    "udongo_wa_asidi": {
+      "id": "udongo_wa_asidi",
+      "type": "soil",
+      "sw": "udongo wa asidi",
+      "zh": "酸性土",
+      "en": "acidic soil",
+      "aliases": [
+        "udongo wa asidi",
+        "acidic soil"
+      ]
+    },
+    "ukame": {
+      "id": "ukame",
+      "type": "problem",
+      "sw": "ukame",
+      "zh": "干旱",
+      "en": "drought",
+      "aliases": [
+        "ukame",
+        "ukosefu wa mvua",
+        "kiangazi kikali",
+        "drought"
+      ]
+    },
+    "mafuriko": {
+      "id": "mafuriko",
+      "type": "problem",
+      "sw": "mafuriko",
+      "zh": "洪涝",
+      "en": "floods",
+      "aliases": [
+        "mafuriko",
+        "maji mengi shambani",
+        "mafuriko ya ghafla",
+        "flood",
+        "floods"
+      ]
+    },
+    "wadudu": {
+      "id": "wadudu",
+      "type": "problem",
+      "sw": "wadudu",
+      "zh": "虫害",
+      "en": "insect pests",
+      "aliases": [
+        "wadudu",
+        "wadudu waharibifu",
+        "viwavijeshi",
+        "pests",
+        "insect pests"
+      ]
+    },
+    "magonjwa": {
+      "id": "magonjwa",
+      "type": "problem",
+      "sw": "magonjwa",
+      "zh": "植物病害",
+      "en": "plant diseases",
+      "aliases": [
+        "magonjwa",
+        "magonjwa ya mimea",
+        "maradhi ya mimea",
+        "ugonjwa wa mimea",
+        "diseases",
+        "plant diseases"
+      ]
+    },
+    "upungufu_wa_virutubisho": {
+      "id": "upungufu_wa_virutubisho",
+      "type": "problem",
+      "sw": "upungufu wa virutubisho",
+      "zh": "养分缺乏",
+      "en": "nutrient deficiency",
+      "aliases": [
+        "upungufu wa virutubisho",
+        "upungufu wa lishe ya mimea",
+        "virutubisho",
+        "nutrient deficiency"
+      ]
+    },
+    "mmomonyoko_wa_udongo": {
+      "id": "mmomonyoko_wa_udongo",
+      "type": "problem",
+      "sw": "mmomonyoko wa udongo",
+      "zh": "水土流失",
+      "en": "soil erosion",
+      "aliases": [
+        "mmomonyoko wa udongo",
+        "udongo kusombwa na maji",
+        "mmomonyoko",
+        "soil erosion"
+      ]
+    },
+    "joto_kali": {
+      "id": "joto_kali",
+      "type": "problem",
+      "sw": "joto kali",
+      "zh": "高温热害",
+      "en": "heat stress",
+      "aliases": [
+        "joto kali",
+        "joto jingi",
+        "heat stress"
+      ]
+    },
+    "umwagiliaji": {
+      "id": "umwagiliaji",
+      "type": "practice",
+      "sw": "umwagiliaji",
+      "zh": "灌溉",
+      "en": "irrigation",
+      "aliases": [
+        "umwagiliaji",
+        "kumwagilia",
+        "kumwagilia mashamba",
+        "irrigation"
+      ]
+    },
+    "matandazo": {
+      "id": "matandazo",
+      "type": "practice",
+      "sw": "matandazo",
+      "zh": "覆盖保墒",
+      "en": "mulching",
+      "aliases": [
+        "matandazo",
+        "kutandaza",
+        "kufunika udongo kwa majani",
+        "kutandika majani",
+        "mulching"
+      ]
+    },
+    "mbolea_ya_asili": {
+      "id": "mbolea_ya_asili",
+      "type": "practice",
+      "sw": "mbolea ya asili",
+      "zh": "有机肥",
+      "en": "organic manure",
+      "aliases": [
+        "mbolea ya asili",
+        "mbolea ya samadi",
+        "mbolea ya mboji",
+        "samadi",
+        "organic manure",
+        "manure"
+      ]
+    },
+    "mbolea_ya_viwandani": {
+      "id": "mbolea_ya_viwandani",
+      "type": "practice",
+      "sw": "mbolea ya viwandani",
+      "zh": "化肥",
+      "en": "chemical fertilizer",
+      "aliases": [
+        "mbolea ya viwandani",
+        "mbolea ya kiwandani",
+        "mbolea ya kemikali",
+        "chemical fertilizer",
+        "fertilizer"
+      ]
+    },
+    "kubadilisha_mazao": {
+      "id": "kubadilisha_mazao",
+      "type": "practice",
+      "sw": "kubadilisha mazao",
+      "zh": "轮作",
+      "en": "crop rotation",
+      "aliases": [
+        "kubadilisha mazao",
+        "kupokezana mazao",
+        "mzunguko wa mazao",
+        "crop rotation"
+      ]
+    },
+    "kupanda_miti": {
+      "id": "kupanda_miti",
+      "type": "practice",
+      "sw": "kupanda miti",
+      "zh": "植树/农林复合",
+      "en": "tree planting",
+      "aliases": [
+        "kupanda miti",
+        "kuotesha miti",
+        "tree planting",
+        "agroforestry"
+      ]
+    },
+    "dawa_za_wadudu": {
+      "id": "dawa_za_wadudu",
+      "type": "practice",
+      "sw": "dawa za wadudu",
+      "zh": "杀虫剂",
+      "en": "pesticides",
+      "aliases": [
+        "dawa za wadudu",
+        "dawa za kuua wadudu",
+        "dawa za kudhibiti wadudu",
+        "pesticides",
+        "pesticide"
+      ]
+    },
+    "mbegu_bora": {
+      "id": "mbegu_bora",
+      "type": "practice",
+      "sw": "mbegu bora",
+      "zh": "良种",
+      "en": "improved seeds",
+      "aliases": [
+        "mbegu bora",
+        "mbegu za kisasa",
+        "improved seeds",
+        "resistant varieties"
+      ]
+    },
+    "mifereji_ya_maji": {
+      "id": "mifereji_ya_maji",
+      "type": "practice",
+      "sw": "mifereji ya maji",
+      "zh": "排水沟",
+      "en": "drainage ditches",
+      "aliases": [
+        "mifereji ya maji",
+        "mitaro ya maji",
+        "mifereji",
+        "drainage"
+      ]
+    },
+    "kuhifadhi_maji": {
+      "id": "kuhifadhi_maji",
+      "type": "practice",
+      "sw": "kuhifadhi maji",
+      "zh": "集水蓄水",
+      "en": "water harvesting",
+      "aliases": [
+        "kuhifadhi maji",
+        "kuvuna maji ya mvua",
+        "hifadhi ya maji",
+        "water harvesting"
+      ]
+    },
+    "usafi_wa_shamba": {
+      "id": "usafi_wa_shamba",
+      "type": "practice",
+      "sw": "usafi wa shamba",
+      "zh": "田园清洁",
+      "en": "field sanitation",
+      "aliases": [
+        "usafi wa shamba",
+        "kusafisha shamba",
+        "kutakasa shamba",
+        "field sanitation"
+      ]
+    },
+    "maji": {
+      "id": "maji",
+      "type": "resource",
+      "sw": "maji",
+      "zh": "水",
+      "en": "water",
+      "aliases": [
+        "maji",
+        "water"
+      ]
+    },
+    "mbegu": {
+      "id": "mbegu",
+      "type": "resource",
+      "sw": "mbegu",
+      "zh": "种子",
+      "en": "seeds",
+      "aliases": [
+        "mbegu",
+        "seeds",
+        "seed"
+      ]
+    },
+    "dawa": {
+      "id": "dawa",
+      "type": "resource",
+      "sw": "dawa",
+      "zh": "农药",
+      "en": "agrochemicals",
+      "aliases": [
+        "dawa",
+        "agrochemicals"
+      ]
+    },
+    "pesa": {
+      "id": "pesa",
+      "type": "resource",
+      "sw": "pesa",
+      "zh": "资金",
+      "en": "money",
+      "aliases": [
+        "pesa",
+        "fedha",
+        "money",
+        "capital"
+      ]
+    },
+    "kazi": {
+      "id": "kazi",
+      "type": "resource",
+      "sw": "kazi",
+      "zh": "劳动力",
+      "en": "labour",
+      "aliases": [
+        "kazi",
+        "labour",
+        "labor"
+      ]
+    },
+    "majani": {
+      "id": "majani",
+      "type": "resource",
+      "sw": "majani",
+      "zh": "秸秆/覆盖物",
+      "en": "crop residues",
+      "aliases": [
+        "majani",
+        "mabaki ya mazao",
+        "crop residues"
+      ]
+    },
+    "miche": {
+      "id": "miche",
+      "type": "resource",
+      "sw": "miche",
+      "zh": "苗木",
+      "en": "seedlings",
+      "aliases": [
+        "miche",
+        "seedlings"
+      ]
+    },
+    "mavuno_mengi": {
+      "id": "mavuno_mengi",
+      "type": "outcome",
+      "sw": "mavuno mengi",
+      "zh": "产量提高",
+      "en": "higher yield",
+      "aliases": [
+        "mavuno mengi",
+        "kuongezeka kwa mavuno",
+        "higher yield",
+        "increased yield"
+      ]
+    },
+    "kupungua_kwa_gharama": {
+      "id": "kupungua_kwa_gharama",
+      "type": "outcome",
+      "sw": "kupungua kwa gharama",
+      "zh": "成本降低",
+      "en": "lower cost",
+      "aliases": [
+        "kupungua kwa gharama",
+        "gharama ndogo",
+        "lower cost",
+        "reduced costs"
+      ]
+    },
+    "rutuba_ya_udongo": {
+      "id": "rutuba_ya_udongo",
+      "type": "outcome",
+      "sw": "rutuba ya udongo",
+      "zh": "土壤肥力提升",
+      "en": "improved soil fertility",
+      "aliases": [
+        "rutuba ya udongo",
+        "rutuba ya ardhi",
+        "soil fertility",
+        "improved soil fertility"
+      ]
+    },
+    "upinzani_dhidi_ya_ukame": {
+      "id": "upinzani_dhidi_ya_ukame",
+      "type": "outcome",
+      "sw": "upinzani dhidi ya ukame",
+      "zh": "抗旱能力",
+      "en": "drought resilience",
+      "aliases": [
+        "upinzani dhidi ya ukame",
+        "kustahimili ukame",
+        "drought resilience"
+      ]
+    },
+    "kupungua_kwa_magonjwa": {
+      "id": "kupungua_kwa_magonjwa",
+      "type": "outcome",
+      "sw": "kupungua kwa magonjwa",
+      "zh": "病害减少",
+      "en": "reduced disease",
+      "aliases": [
+        "kupungua kwa magonjwa",
+        "reduced disease"
+      ]
+    },
+    "kuhifadhi_unyevu": {
+      "id": "kuhifadhi_unyevu",
+      "type": "outcome",
+      "sw": "kuhifadhi unyevu",
+      "zh": "保墒",
+      "en": "soil moisture retention",
+      "aliases": [
+        "kuhifadhi unyevu",
+        "unyevu wa udongo",
+        "soil moisture"
+      ]
+    },
+    "kupungua_kwa_wadudu": {
+      "id": "kupungua_kwa_wadudu",
+      "type": "outcome",
+      "sw": "kupungua kwa wadudu",
+      "zh": "虫害减少",
+      "en": "reduced pests",
+      "aliases": [
+        "kupungua kwa wadudu",
+        "reduced pests"
+      ]
+    },
+    "kupungua_kwa_mmonyoko": {
+      "id": "kupungua_kwa_mmonyoko",
+      "type": "outcome",
+      "sw": "kupungua kwa mmomonyoko",
+      "zh": "水土流失减少",
+      "en": "reduced soil erosion",
+      "aliases": [
+        "kupungua kwa mmomonyoko",
+        "reduced soil erosion"
+      ]
+    },
+    "kupungua_kwa_mafuriko": {
+      "id": "kupungua_kwa_mafuriko",
+      "type": "outcome",
+      "sw": "kupungua kwa mafuriko",
+      "zh": "洪涝减少",
+      "en": "reduced flooding",
+      "aliases": [
+        "kupungua kwa mafuriko",
+        "reduced flooding"
+      ]
+    }
+  },
+  "triples": [
+    {
+      "id": "t001",
+      "head": "mahindi",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t002",
+      "head": "mahindi",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_kichanga"
+    },
+    {
+      "id": "t003",
+      "head": "mpunga",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_mfinyanzi"
+    },
+    {
+      "id": "t004",
+      "head": "mpunga",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t005",
+      "head": "nyanya",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t006",
+      "head": "nyanya",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_kichanga"
+    },
+    {
+      "id": "t007",
+      "head": "viazi_mviringo",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_kichanga"
+    },
+    {
+      "id": "t008",
+      "head": "viazi_mviringo",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t009",
+      "head": "miwa",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t010",
+      "head": "miwa",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_mfinyanzi"
+    },
+    {
+      "id": "t011",
+      "head": "maharagwe",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_kichanga"
+    },
+    {
+      "id": "t012",
+      "head": "maharagwe",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t013",
+      "head": "karanga",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_kichanga"
+    },
+    {
+      "id": "t014",
+      "head": "karanga",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t015",
+      "head": "kahawa",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wa_asidi"
+    },
+    {
+      "id": "t016",
+      "head": "kahawa",
+      "pred": "hupendwa_na_udongo",
+      "tail": "udongo_wenye_rutuba"
+    },
+    {
+      "id": "t017",
+      "head": "mahindi",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t018",
+      "head": "mahindi",
+      "pred": "husumbuliwa_na",
+      "tail": "wadudu"
+    },
+    {
+      "id": "t019",
+      "head": "mahindi",
+      "pred": "husumbuliwa_na",
+      "tail": "upungufu_wa_virutubisho"
+    },
+    {
+      "id": "t020",
+      "head": "mpunga",
+      "pred": "husumbuliwa_na",
+      "tail": "mafuriko"
+    },
+    {
+      "id": "t021",
+      "head": "mpunga",
+      "pred": "husumbuliwa_na",
+      "tail": "wadudu"
+    },
+    {
+      "id": "t022",
+      "head": "mpunga",
+      "pred": "husumbuliwa_na",
+      "tail": "upungufu_wa_virutubisho"
+    },
+    {
+      "id": "t023",
+      "head": "nyanya",
+      "pred": "husumbuliwa_na",
+      "tail": "magonjwa"
+    },
+    {
+      "id": "t024",
+      "head": "nyanya",
+      "pred": "husumbuliwa_na",
+      "tail": "wadudu"
+    },
+    {
+      "id": "t025",
+      "head": "nyanya",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t026",
+      "head": "viazi_mviringo",
+      "pred": "husumbuliwa_na",
+      "tail": "magonjwa"
+    },
+    {
+      "id": "t027",
+      "head": "viazi_mviringo",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t028",
+      "head": "miwa",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t029",
+      "head": "miwa",
+      "pred": "husumbuliwa_na",
+      "tail": "wadudu"
+    },
+    {
+      "id": "t030",
+      "head": "maharagwe",
+      "pred": "husumbuliwa_na",
+      "tail": "magonjwa"
+    },
+    {
+      "id": "t031",
+      "head": "maharagwe",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t032",
+      "head": "karanga",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t033",
+      "head": "karanga",
+      "pred": "husumbuliwa_na",
+      "tail": "magonjwa"
+    },
+    {
+      "id": "t034",
+      "head": "kahawa",
+      "pred": "husumbuliwa_na",
+      "tail": "magonjwa"
+    },
+    {
+      "id": "t035",
+      "head": "kahawa",
+      "pred": "husumbuliwa_na",
+      "tail": "wadudu"
+    },
+    {
+      "id": "t036",
+      "head": "kahawa",
+      "pred": "husumbuliwa_na",
+      "tail": "ukame"
+    },
+    {
+      "id": "t037",
+      "head": "ukame",
+      "pred": "hutatuliwa_na",
+      "tail": "umwagiliaji"
+    },
+    {
+      "id": "t038",
+      "head": "ukame",
+      "pred": "hutatuliwa_na",
+      "tail": "matandazo"
+    },
+    {
+      "id": "t039",
+      "head": "ukame",
+      "pred": "hutatuliwa_na",
+      "tail": "kuhifadhi_maji"
+    },
+    {
+      "id": "t040",
+      "head": "mafuriko",
+      "pred": "hutatuliwa_na",
+      "tail": "mifereji_ya_maji"
+    },
+    {
+      "id": "t041",
+      "head": "mafuriko",
+      "pred": "hutatuliwa_na",
+      "tail": "kupanda_miti"
+    },
+    {
+      "id": "t042",
+      "head": "wadudu",
+      "pred": "hutatuliwa_na",
+      "tail": "dawa_za_wadudu"
+    },
+    {
+      "id": "t043",
+      "head": "wadudu",
+      "pred": "hutatuliwa_na",
+      "tail": "kubadilisha_mazao"
+    },
+    {
+      "id": "t044",
+      "head": "wadudu",
+      "pred": "hutatuliwa_na",
+      "tail": "mbegu_bora"
+    },
+    {
+      "id": "t045",
+      "head": "wadudu",
+      "pred": "hutatuliwa_na",
+      "tail": "usafi_wa_shamba"
+    },
+    {
+      "id": "t046",
+      "head": "magonjwa",
+      "pred": "hutatuliwa_na",
+      "tail": "mbegu_bora"
+    },
+    {
+      "id": "t047",
+      "head": "magonjwa",
+      "pred": "hutatuliwa_na",
+      "tail": "kubadilisha_mazao"
+    },
+    {
+      "id": "t048",
+      "head": "magonjwa",
+      "pred": "hutatuliwa_na",
+      "tail": "usafi_wa_shamba"
+    },
+    {
+      "id": "t049",
+      "head": "upungufu_wa_virutubisho",
+      "pred": "hutatuliwa_na",
+      "tail": "mbolea_ya_asili"
+    },
+    {
+      "id": "t050",
+      "head": "upungufu_wa_virutubisho",
+      "pred": "hutatuliwa_na",
+      "tail": "mbolea_ya_viwandani"
+    },
+    {
+      "id": "t051",
+      "head": "upungufu_wa_virutubisho",
+      "pred": "hutatuliwa_na",
+      "tail": "kubadilisha_mazao"
+    },
+    {
+      "id": "t052",
+      "head": "mmomonyoko_wa_udongo",
+      "pred": "hutatuliwa_na",
+      "tail": "matandazo"
+    },
+    {
+      "id": "t053",
+      "head": "mmomonyoko_wa_udongo",
+      "pred": "hutatuliwa_na",
+      "tail": "kupanda_miti"
+    },
+    {
+      "id": "t054",
+      "head": "mmomonyoko_wa_udongo",
+      "pred": "hutatuliwa_na",
+      "tail": "kubadilisha_mazao"
+    },
+    {
+      "id": "t055",
+      "head": "joto_kali",
+      "pred": "hutatuliwa_na",
+      "tail": "matandazo"
+    },
+    {
+      "id": "t056",
+      "head": "joto_kali",
+      "pred": "hutatuliwa_na",
+      "tail": "umwagiliaji"
+    },
+    {
+      "id": "t057",
+      "head": "joto_kali",
+      "pred": "hutatuliwa_na",
+      "tail": "kupanda_miti"
+    },
+    {
+      "id": "t058",
+      "head": "umwagiliaji",
+      "pred": "hutumia",
+      "tail": "maji"
+    },
+    {
+      "id": "t059",
+      "head": "umwagiliaji",
+      "pred": "hutumia",
+      "tail": "pesa"
+    },
+    {
+      "id": "t060",
+      "head": "matandazo",
+      "pred": "hutumia",
+      "tail": "majani"
+    },
+    {
+      "id": "t061",
+      "head": "matandazo",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t062",
+      "head": "mbolea_ya_asili",
+      "pred": "hutumia",
+      "tail": "majani"
+    },
+    {
+      "id": "t063",
+      "head": "mbolea_ya_asili",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t064",
+      "head": "mbolea_ya_viwandani",
+      "pred": "hutumia",
+      "tail": "pesa"
+    },
+    {
+      "id": "t065",
+      "head": "mbolea_ya_viwandani",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t066",
+      "head": "kubadilisha_mazao",
+      "pred": "hutumia",
+      "tail": "mbegu"
+    },
+    {
+      "id": "t067",
+      "head": "kubadilisha_mazao",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t068",
+      "head": "kupanda_miti",
+      "pred": "hutumia",
+      "tail": "miche"
+    },
+    {
+      "id": "t069",
+      "head": "kupanda_miti",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t070",
+      "head": "dawa_za_wadudu",
+      "pred": "hutumia",
+      "tail": "dawa"
+    },
+    {
+      "id": "t071",
+      "head": "dawa_za_wadudu",
+      "pred": "hutumia",
+      "tail": "pesa"
+    },
+    {
+      "id": "t072",
+      "head": "mbegu_bora",
+      "pred": "hutumia",
+      "tail": "mbegu"
+    },
+    {
+      "id": "t073",
+      "head": "mbegu_bora",
+      "pred": "hutumia",
+      "tail": "pesa"
+    },
+    {
+      "id": "t074",
+      "head": "mifereji_ya_maji",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t075",
+      "head": "mifereji_ya_maji",
+      "pred": "hutumia",
+      "tail": "pesa"
+    },
+    {
+      "id": "t076",
+      "head": "kuhifadhi_maji",
+      "pred": "hutumia",
+      "tail": "maji"
+    },
+    {
+      "id": "t077",
+      "head": "kuhifadhi_maji",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t078",
+      "head": "usafi_wa_shamba",
+      "pred": "hutumia",
+      "tail": "kazi"
+    },
+    {
+      "id": "t079",
+      "head": "umwagiliaji",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t080",
+      "head": "umwagiliaji",
+      "pred": "huongeza",
+      "tail": "upinzani_dhidi_ya_ukame"
+    },
+    {
+      "id": "t081",
+      "head": "matandazo",
+      "pred": "huongeza",
+      "tail": "kuhifadhi_unyevu"
+    },
+    {
+      "id": "t082",
+      "head": "matandazo",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t083",
+      "head": "mbolea_ya_asili",
+      "pred": "huongeza",
+      "tail": "rutuba_ya_udongo"
+    },
+    {
+      "id": "t084",
+      "head": "mbolea_ya_asili",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t085",
+      "head": "mbolea_ya_asili",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_gharama"
+    },
+    {
+      "id": "t086",
+      "head": "mbolea_ya_viwandani",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t087",
+      "head": "kubadilisha_mazao",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_magonjwa"
+    },
+    {
+      "id": "t088",
+      "head": "kubadilisha_mazao",
+      "pred": "huongeza",
+      "tail": "rutuba_ya_udongo"
+    },
+    {
+      "id": "t089",
+      "head": "kubadilisha_mazao",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t090",
+      "head": "kupanda_miti",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_mmonyoko"
+    },
+    {
+      "id": "t091",
+      "head": "kupanda_miti",
+      "pred": "huongeza",
+      "tail": "kuhifadhi_unyevu"
+    },
+    {
+      "id": "t092",
+      "head": "dawa_za_wadudu",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_wadudu"
+    },
+    {
+      "id": "t093",
+      "head": "dawa_za_wadudu",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t094",
+      "head": "mbegu_bora",
+      "pred": "huongeza",
+      "tail": "upinzani_dhidi_ya_ukame"
+    },
+    {
+      "id": "t095",
+      "head": "mbegu_bora",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_magonjwa"
+    },
+    {
+      "id": "t096",
+      "head": "mbegu_bora",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t097",
+      "head": "mifereji_ya_maji",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_mafuriko"
+    },
+    {
+      "id": "t098",
+      "head": "mifereji_ya_maji",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t099",
+      "head": "kuhifadhi_maji",
+      "pred": "huongeza",
+      "tail": "upinzani_dhidi_ya_ukame"
+    },
+    {
+      "id": "t100",
+      "head": "kuhifadhi_maji",
+      "pred": "huongeza",
+      "tail": "mavuno_mengi"
+    },
+    {
+      "id": "t101",
+      "head": "usafi_wa_shamba",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_wadudu"
+    },
+    {
+      "id": "t102",
+      "head": "usafi_wa_shamba",
+      "pred": "huongeza",
+      "tail": "kupungua_kwa_magonjwa"
+    }
+  ]
+}
