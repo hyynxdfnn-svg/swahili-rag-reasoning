@@ -3,8 +3,7 @@
 > 《人工智能》课程期末课程论文配套代码 · 研究主线 C（系统/应用型）  
 > 斯瓦希里语农业问答 · A*/MCTS 路径搜索 · 特征校准 · FastAPI + 原生 Web 前端
 
-**GitHub 仓库**：https://github.com/fangzidong/swahili-rag-reasoning  
-（若你的 GitHub 用户名不同，请将仓库推送至自己的账号后替换此链接；论文封面与附录同步替换即可。）
+**GitHub 仓库**：https://github.com/hyynxdfnn-svg/swahili-rag-reasoning
 
 ---
 
@@ -114,19 +113,16 @@ python -m unittest discover -s tests -v # 9. 冒烟测试
 
 关键结论：A* 在规范问句上已接近上限，但同义改写下降到 88.1%；MCTS 凭借实体覆盖率奖励保持 100%；未校准方法的置信度严重偏低（ECE 0.55–0.68），经 15 维特征校准后 ECE 降至 0.035（规范集）与 0.091（改写集）。人工抽检 30 条输出：事实正确性 5.00、完整性 4.53、斯瓦希里语流畅度 4.53（5 分制）。
 
-## 6. 提交到 GitHub
+## 6. 仓库与复现
 
-本目录已初始化本地 Git 仓库并完成提交。由于本机没有 GitHub 凭据，请在你的账号下创建空仓库后推送：
+代码已推送至 GitHub：<https://github.com/hyynxdfnn-svg/swahili-rag-reasoning>（默认分支 `main`）。本地复现只需克隆后安装依赖：
 
 ```bash
-# 1) 在 GitHub 上新建空仓库 swahili-rag-reasoning（不要勾选 README）
-# 2) 关联远程并推送
-git remote add origin https://github.com/<你的用户名>/swahili-rag-reasoning.git
-git branch -M main
-git push -u origin main
+git clone https://github.com/hyynxdfnn-svg/swahili-rag-reasoning.git
+cd swahili-rag-reasoning
+pip install -r requirements.txt
+python backend/app.py          # 浏览器访问 http://127.0.0.1:8000
 ```
-
-推送后，请将论文封面、附录与 README 中的仓库链接替换为实际地址（若用户名不是 `fangzidong`）。
 
 ## 7. 说明与局限
 
